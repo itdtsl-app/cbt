@@ -1,0 +1,16 @@
+# Skrip database berisi salt hash password & akun admin default.
+# Jangan ikut ke repo publik. Simpan lokal atau di repo privat.
+supabase_setup.sql
+*.sql
+
+# Rahasia & cadangan
+.env
+.env.*
+*.bak
+*.backup
+
+# File sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
